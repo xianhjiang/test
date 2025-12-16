@@ -1,4 +1,4 @@
 export const config = {
   apiUrl: "https://api.example.com",
-  timeout: 8001
+  timeout: 8002
 }
