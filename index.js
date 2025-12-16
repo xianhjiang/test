@@ -6,3 +6,6 @@ export const config = {
 function calcScore(a, b) {
   return a + b;
 }
+function calcScore(a, b) {
+  return a + b + 1;
+}
